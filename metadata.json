@@ -1,0 +1,9 @@
+
+{
+  "name": "Leap: Class 10 Gamified",
+  "description": "A Duolingo-inspired learning platform for Class 10 CBSE/ICSE Math and Science, featuring micro-lessons, visual analogies, and an AI tutor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
